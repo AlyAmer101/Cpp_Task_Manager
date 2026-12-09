@@ -1,0 +1,42 @@
+# Visual Studio build artifacts
+Debug/
+Release/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio cache/options
+.vs/
+*.VC.db
+*.VC.db-shm
+*.VC.db-wal
+*.opendb
+
+# C++ compiled files
+*.obj
+*.o
+*.dll
+*.exe
+*.ilk
+*.pdb
+*.aps
+*.pch
+*.idb
+*.lib
+*.exp
+*.log
+
+# Generated files
+x64/
+Win32/
+ipch/
+Generated Files/
+
+# ReSharper / Rider
+*.DotSettings.user
+.idea/
+
+# OS generated files
+Thumbs.db
+.DS_Store
